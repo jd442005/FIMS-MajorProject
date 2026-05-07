@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>File History</title>
+  </head>
+  <body>
+    <h1>History for: {{ path }}</h1>
+    <p><a href="/">Back</a></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Event</th>
+          <th>Old Hash</th>
+          <th>New Hash</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in rows %}
+        <tr>
+          <td>{{ r['timestamp'] }}</td>
+          <td>{{ r['event_type'] }}</td>
+          <td>{{ r['old_hash'] or '-' }}</td>
+          <td>{{ r['new_hash'] or '-' }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </body>
+</html>

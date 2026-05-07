@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment file
+.env
+
+# Database files
+*.db
+*.sqlite3
+
+# Temp folders
+temp/
+tmp/
+
+# Logs
+*.log
